@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SyncWatch</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="joinScreen" class="join">
+  <div class="join-card">
+    <h2>🎬 Join SyncWatch</h2>
+    <input id="nameInput" placeholder="Enter your name">
+    <input id="avatarInput" type="file" accept="image/*">
+    <button id="joinBtn">Continue</button>
+  </div>
+</div>
+
+<header>
+  <h3>🎬 SyncWatch By Ajay</h3>
+  <span id="roomInfo"></span>
+</header>
+
+<main>
+  <div class="video-section">
+    <input type="file" id="videoFile" accept="video/*">
+    <input type="text" id="videoUrl" placeholder="Paste video link (.mp4 or YouTube)">
+    <button id="loadUrl">Load</button>
+
+    <video id="video" controls></video>
+    <iframe id="ytFrame" allow="autoplay" allowfullscreen></iframe>
+
+    <div class="controls">
+      <button id="micBtn">🎤 Mic</button>
+      <button id="speakerBtn">🔊 Speaker</button>
+    </div>
+  </div>
+
+  <aside>
+    <h4>👥 Watching Now</h4>
+    <div id="users"></div>
+
+    <h4>💬 Chat</h4>
+    <div id="chat"></div>
+    <input id="chatInput" placeholder="Message">
+    <button id="sendBtn">Send</button>
+  </aside>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

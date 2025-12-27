@@ -1,0 +1,16 @@
+
+*{box-sizing:border-box;font-family:Arial}
+body{margin:0;background:#0f0f0f;color:#fff}
+.join{position:fixed;inset:0;background:linear-gradient(135deg,#000,#222);display:flex;justify-content:center;align-items:center;z-index:10}
+.join-card{background:#111;padding:25px;border-radius:12px;width:300px;text-align:center;box-shadow:0 0 20px #000}
+.join-card input, .join-card button{width:100%;margin:8px 0;padding:10px;border-radius:6px;border:none}
+.join-card button{background:#e50914;color:#fff;font-weight:bold;cursor:pointer}
+
+header{background:#181818;padding:10px;display:flex;justify-content:space-between;align-items:center}
+main{display:flex;flex-wrap:wrap}
+.video-section{flex:2;padding:10px}
+aside{flex:1;background:#1b1b1b;padding:10px;display:flex;flex-direction:column}
+video,iframe{width:100%;background:#000;max-height:60vh;display:none}
+#users,#chat{flex:1;border:1px solid #333;margin-bottom:6px;padding:6px;overflow:auto}
+.controls button{margin-right:5px;padding:6px 10px;border-radius:6px;border:none;cursor:pointer}
+@media(max-width:768px){main{flex-direction:column}}
